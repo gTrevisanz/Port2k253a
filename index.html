@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="links">
+                <div class="link ativo" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#">Sobre mim</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="materias.html">Matérias</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="portold.html">Portfólios Antigos</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="certificados.html">Certificados</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="ppe.html">PPE</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a id="curriculo" onclick="abrirModal(event)">Currículo</a></div>
+            </div>
+        </div>
+    </nav>
+    <dialog>
+        <h1 class="fechar" id="fechar">X</h1>
+        <h1>Tem certeza que deseja baixar meu curriculo?</h1>
+        <a href="imagem/CURRICULO .pdf" download class="botao-baixar">Baixar</a>
+    </dialog>
+    <div class="linha"></div>
+    <section>
+        <div class="main-container">
+            <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                <img src="imagem/feio.jpeg" alt="">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Oi, eu sou <span>Gabriel Trevisan Ribeiro</span></h1>
+                <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000"> Meu nome é Gabriel Trevisan Ribeiro, tenho 17 anos, nasci em Florianópolis e estou no terceiro ano do ensino médio.
+                    Quando terminar a escola quero cursar Ciência da Computação, pois meu maior objetivo é me tornar um <span>desenvolvedor mobile</span> e criar aplicativos que realmente façam a diferença na vida das pessoas. Também sonho no futuro em morar fora do país.</p>
+                <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                    <a href="https://github.com/gTrevisanz" target="_blank" ><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/gabriel-trevisan-ribeiro-64434b305/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="index.js"></script>
+    <script>
+        AOS.init({offset: 0});
+    </script>
+</body>
+</html>

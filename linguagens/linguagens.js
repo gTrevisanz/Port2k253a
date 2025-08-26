@@ -18,6 +18,15 @@ function mostrarConteudo(tipo, elemento) {
     desc5: "conteudo5",
     hab5: "conteudo5",
     crit5: "conteudo5",
+    desc6: "conteudo6",
+    hab6: "conteudo6",
+    crit6: "conteudo6",
+    desc7: "conteudo7",
+    hab7: "conteudo7",
+    crit7: "conteudo7",
+    desc8: "conteudo8",
+    hab8: "conteudo8",
+    crit8: "conteudo8",
   };
 
   const conteudoId = mapaIds[tipo];
@@ -46,7 +55,21 @@ function mostrarConteudo(tipo, elemento) {
 
     desc5: "<p>Produzir um site em grupo com conteúdos confiáveis sobre temas variados, como direitos humanos, cinema, literatura e história, desenvolvendo habilidades de pesquisa, organização de informações e uso criativo da tecnologia.</p>",
     hab5: "<p>Habilidades trabalhadas: H23 </p>",
-    crit5: "<p>Gostei da atividade porque pude aprender com diferentes fontes e entender melhor assuntos importantes. Foi legal montar o site e ver como o repertório faz diferença na hora de informar.</p>"
+    crit5: "<p>Gostei da atividade porque pude aprender com diferentes fontes e entender melhor assuntos importantes. Foi legal montar o site e ver como o repertório faz diferença na hora de informar.</p>",
+
+    desc6: "<p>Dando continuidade à nossa revista literária Literatura Viva, acrescentamos novas atividades. A primeira consistiu na produção de duas cartas, um manifesto, um poema e uma arte de minha autoria, todos inspirados nos acontecimentos e personagens do livro Parque Industrial. Já a segunda proposta foi a elaboração de um vídeo.</p>",
+    hab6: "<p>Habilidades trabalhadas: H4 e H24 </p>",
+    crit6: "<p>A atividade foi interessante porque permitiu explorar a obra de forma criativa, unindo escrita, arte e interpretação.</p>",
+
+      desc7: "<p>Nas aulas de inglês, estudamos um novo conteúdo: Simple Present e Present Continuous. Para praticar, recebemos como proposta a criação de um texto em formato de biografia, no qual deveríamos falar sobre alguns de nossos interesses pessoais ligados à cultura artística, como filme, artista e música preferidos.</p>",
+      hab7: "<p>Habilidades trabalhadas: H11 e H25 </p>",
+      crit7: "<p>A atividade foi útil porque ajudou a treinar o uso do Simple Present e do Present Continuous de forma prática, além de permitir expressar meus gostos pessoais em inglês.</p>",
+
+       desc8: "<p>Realização de uma redação na plataforma Redação Online</p>",
+      hab8: "<p>Habilidades não informadas</p>",
+      crit8: "<p>Foi importante porque me ajudou a praticar a escrita de forma estruturada, permitindo refletir sobre o tema e melhorar minha organização de ideias.</p>",
+
+
 
   };
 

@@ -20,7 +20,16 @@ function mostrarConteudo(tipo, elemento) {
     crit5: "conteudo5",
     desc6: "conteudo6",
     hab6: "conteudo6",
-    crit6: "conteudo6"
+    crit6: "conteudo6",
+    desc7: "conteudo7",
+    hab7: "conteudo7",
+    crit7: "conteudo7",
+    desc8: "conteudo8",
+    hab8: "conteudo8",
+    crit8: "conteudo8",
+    desc9: "conteudo9",
+    hab9: "conteudo9",
+    crit9: "conteudo9"
 
   };
   const conteudoId = mapaIds[tipo];
@@ -53,7 +62,19 @@ function mostrarConteudo(tipo, elemento) {
 
     desc6: "<p>A criação de um site sobre o campo magnético da Terra, os fenômenos das auroras austrais e boreais, e como esses temas estão relacionados ao eletromagnetismo estudados em sala de aula.</p>",
     hab6: "<p>Não Informado.</p>",
-    crit6: "<p>Ao desenvolver o site, percebi que organizar as informações de forma clara e visual ajudou a compreender melhor a relação entre o campo magnético da Terra, as auroras e os conceitos de eletromagnetismo estudados em sala.</p>"
+    crit6: "<p>Ao desenvolver o site, percebi que organizar as informações de forma clara e visual ajudou a compreender melhor a relação entre o campo magnético da Terra, as auroras e os conceitos de eletromagnetismo estudados em sala.</p>",
+
+    desc7: "<p>Analisar a evolução histórica do uso da energia e seu impacto no cotidiano humano, utilizando o ventilador como objeto de estudo. O trabalho demonstrará como era a vida antes dessa tecnologia (Passado), avaliará seus benefícios e malefícios atuais (Presente) e proporá inovações futuras focadas em maior eficiência e sustentabilidade (Futuro).</</p>",
+    hab7: "<p>Competência: C1 e C2 - H1, H2, H5 e H9.</p>",
+    crit7: "<p>O formato Passado, Presente e Futuro exige uma pesquisa profunda sobre como vivíamos antes, além de um olhar crítico sobre o presente. O maior desafio foi projetar o Futuro de forma criativa e sustentável. A principal dificuldade prática foi condensar tanta pesquisa em apenas 3 slides.</p>",
+
+    desc8: "<p>O objetivo do nosso grupo é pesquisar sobre a Centrifugação. Vamos focar em entender como ela funciona, que é usando a força centrífuga para separar coisas de densidades diferentes, e ver onde isso é usado na prática (como em laticínios ou análises de sangue).</p>",
+    hab8: "<p>.</p>",
+    crit8: "<p>Achei a atividade interessante porque ela mostra como a química realmente é usada no dia a dia, fora da escola. O mais difícil é pegar um tema técnico, como a centrifugação, e conseguir explicar de um jeito simples e rápido para a turma toda entender.</p>",
+
+    desc9: "<p>O objetivo deste vídeo é explicar de forma clara e dinâmica o que é a destilação por arraste a vapor. Vamos mostrar como esse processo funciona para extrair os óleos essenciais do alecrim, lavanda e manjericão, destacando as características dessas plantas e as principais aplicações desses óleos (em cosméticos, terapias, etc.).</p>",
+    hab9: "<p>.</p>",
+    crit9: "<p>Achei a ideia do vídeo ótima, pois é bem mais dinâmica e moderna do que fazer um relatório escrito. O tema (plantas e óleos essenciais) também é interessante e fácil de visualizar.</p>"
   };
 
   conteudo.innerHTML = textos[tipo];

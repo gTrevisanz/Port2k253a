@@ -2,67 +2,56 @@
 body {
     background-color: black;
     overflow-x: hidden;
-    /* REMOVIDO: display: flex e suas propriedades para corrigir o layout */
 }
 
 a.banner-link {
-    text-decoration: none; /* Remove o sublinhado do link do banner */
-}
-
-.banner {
-    font-size: 50px;
-    position: absolute; 
-    top: 0;
-    left: 0;
-    width: 100%;
-    background-color: #1e1e1e;
-    color: #ffffff;
-    font-weight: 600;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem;
-    font-family: 'Poppins', sans-serif;
-
+    text-decoration: none;
 }
 
 .banner1 {
-   font-size: 50px;
+    font-size: 50px;
     background-color: #1e1e1e;
     color: #ffffff;
     font-weight: 600;
-    text-align: center; /* Centraliza o texto */
+    text-align: center;
     padding: 1rem;
     font-family: 'Poppins', sans-serif;
-    /* Adiciona margem para espaçamento como na imagem */
+    margin-bottom: 3rem; 
 }
 
+/* CONTAINER */
 .card-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
     gap: 20px;
     max-width: 1200px;
     margin-left: auto;
     margin-right: auto;
-   
     margin-top: 3rem;
     margin-bottom: 5rem; 
     padding: 0 20px; 
 }
 
 
-/* --- DESIGN DOS CARDS (NÃO FOI ALTERADO) --- */
+/* --- DESIGN DOS CARDS (TAMANHO UNIFORME) --- */
 .card {
-    margin: 7rem;
+    margin: 0; 
     background-color: #3B3B3B;
     width: 100%;
-    max-width: 450px;
+    /* Definindo a largura máxima para todos os cards */
+    max-width: 400px; 
+    
+    /* 🌟 PROPRIEDADE CHAVE: Define uma altura mínima para uniformizar o tamanho */
+    min-height: 550px; 
+    
     height: auto;
     border-radius: 10px;
 }
 
-.card1{
-margin-top: 2rem;
+/* Opcional: Remova o .card2 se ele não tiver estilos únicos */
+.card2{
+    /* Deixado vazio para herdar as propriedades uniformes de .card */
 }
 
 .tituloCard {
@@ -142,7 +131,7 @@ ul li:hover {
 }
 
 .navegacaoMini.ativo::before {
-    transform: translateX(-50%)
+    transform: translateX(-50%) scale(1);
 }
 
 .imagemCard {
@@ -187,14 +176,12 @@ ul li:hover {
 /* --- AJUSTE PARA TELAS MENORES (RESPONSIVIDADE) --- */
 @media (max-width: 900px) {
     .card-container {
-        grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+        flex-direction: column; 
+        align-items: center;
     }
 }
 
 @media (max-width: 600px) {
-    .card-container {
-        grid-template-columns: 1fr; /* 1 coluna */
-    }
     .banner {
         font-size: 36px;
     }

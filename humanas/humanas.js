@@ -15,6 +15,15 @@ function mostrarConteudo(tipo, elemento) {
     desc4: "conteudo4",
     hab4: "conteudo4",
     crit4: "conteudo4",
+    desc5: "conteudo5",
+    hab5: "conteudo5",
+    crit5: "conteudo5",
+    desc6: "conteudo6",
+    hab6: "conteudo6",
+    crit6: "conteudo6",
+    desc7: "conteudo7",
+    hab7: "conteudo7",
+    crit7: "conteudo7",
   };
 
   const conteudoId = mapaIds[tipo];
@@ -40,8 +49,18 @@ function mostrarConteudo(tipo, elemento) {
     desc4: "<p>O objetivo desta atividade foi analisar a localização, participação na 2ª Guerra Mundial, composição étnica e religiosa, além do processo de independência de um país, relacionando esses aspectos ao contexto histórico estudado em sala de aula..</p>",
     hab4: "<p>H30 – Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas  públicas. H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e  ambientais no contexto da sociedade brasileira. H40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade.</p>",
     crit4: "<p>Achei interessante pesquisar sobre o Mali, porque percebi como o processo de independência foi marcado por desafios políticos e sociais. A atividade me ajudou a entender melhor a ligação entre a colonização, as disputas internas e as dificuldades que o país ainda enfrenta atualmente.</p>",
-  
-  
+    
+    desc5: "<p>Analisar o Governo Provisório (1930–1934) focando na centralização do poder e no início das políticas sociais varguistas, utilizando para isso a interpretação de fontes oficiais, o confronto de visões historiográficas, a análise da cobertura midiática da época e a investigação dos impactos sociais e regionais.</p>",
+    hab5: "<p>Habilidades não informadas.</p>",
+    crit5: "<p>Achei a atividade muito para analisar o governo provisório </p>",
+
+    desc6: "<p>Estudar a Operação Condor, a rede internacional de cooperação repressiva entre ditaduras sul-americanas (com apoio dos EUA) para perseguir e eliminar opositores políticos fora das fronteiras. A pesquisa deve detalhar seus mecanismos e alcance, culminando na produção de um infográfico e em uma apresentação oral que destaque sua relação com a intervenção norte-americana na região.</p>",
+    hab6: "<p>Habilidades não informadas.</p>",
+    crit6: "<p>Ficou claro como a repressão das ditaduras era uma rede coordenada internacionalmente e não atos isolados. A atividade ajudou a entender a ligação direta entre a intervenção dos EUA e a dimensão da violência política na América Latina.</p>",
+    
+    desc7: "<p>Analisamos como o Paraguai lidou com sua ditadura para traçar um paralelo com o Brasil. A partir disso, criamos um pôster questionando o esquecimento histórico e refletindo se apagar o passado é uma ameaça à democracia atual.</p>",
+    hab7: "<p>H4 - Compreender mudanças e permanências ao longo do tempo na constituição da sociedade. H10 - Compreender as transformações no mundo do trabalho, geradas por mudanças na ordem econômica. H39 - Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira.</p>",
+    crit7: "<p>Achei a atividade muito impactante. Comparar o Brasil com o Paraguai deixa claro como ainda temos dificuldade em lidar com o nosso passado. O trabalho no pôster serviu como um alerta necessário.</p>",
   
   
   

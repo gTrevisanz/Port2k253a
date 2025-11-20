@@ -12,6 +12,9 @@ function mostrarConteudo(tipo, elemento) {
     desc3: "conteudo3",
     hab3: "conteudo3",
     crit3: "conteudo3",
+    desc4: "conteudo4",
+    hab4: "conteudo4",
+    crit4: "conteudo4",
   };
 
   const conteudoId = mapaIds[tipo];
@@ -33,6 +36,10 @@ function mostrarConteudo(tipo, elemento) {
     desc3: "<p>Realização da prova Passe de Matemática, uma avaliação padronizada para aferir os conhecimentos adquiridos ao longo do período letivo.</p>",
     hab3: "<p>Habilidades nao informadas</p>",
     crit3: "<p>Preciso melhorar meu desepenho.</p>",
+
+    desc4: "<p>Realização da prova Passe de Matemática, uma avaliação padronizada para aferir os conhecimentos adquiridos ao longo do período letivo.</p>",
+    hab4: "<p>Habilidades nao informadas</p>",
+    crit4: "<p>Preciso melhorar meu desepenho.</p>",
   };
 
   conteudo.innerHTML = textos[tipo];

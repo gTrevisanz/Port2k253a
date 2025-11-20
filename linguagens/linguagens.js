@@ -27,6 +27,15 @@ function mostrarConteudo(tipo, elemento) {
     desc8: "conteudo8",
     hab8: "conteudo8",
     crit8: "conteudo8",
+    desc9: "conteudo9",
+    hab9: "conteudo9",
+    crit9: "conteudo9",
+    desc10: "conteudo10",
+    hab10: "conteudo10",
+    crit10: "conteudo10",
+    desc11: "conteudo11",
+    hab11: "conteudo11",
+    crit11: "conteudo11",
   };
 
   const conteudoId = mapaIds[tipo];
@@ -61,16 +70,25 @@ function mostrarConteudo(tipo, elemento) {
     hab6: "<p>Habilidades trabalhadas: H4 e H24 </p>",
     crit6: "<p>A atividade foi interessante porque permitiu explorar a obra de forma criativa, unindo escrita, arte e interpretação.</p>",
 
-      desc7: "<p>Nas aulas de inglês, estudamos um novo conteúdo: Simple Present e Present Continuous. Para praticar, recebemos como proposta a criação de um texto em formato de biografia, no qual deveríamos falar sobre alguns de nossos interesses pessoais ligados à cultura artística, como filme, artista e música preferidos.</p>",
-      hab7: "<p>Habilidades trabalhadas: H11 e H25 </p>",
-      crit7: "<p>A atividade foi útil porque ajudou a treinar o uso do Simple Present e do Present Continuous de forma prática, além de permitir expressar meus gostos pessoais em inglês.</p>",
+    desc7: "<p>Nas aulas de inglês, estudamos um novo conteúdo: Simple Present e Present Continuous. Para praticar, recebemos como proposta a criação de um texto em formato de biografia, no qual deveríamos falar sobre alguns de nossos interesses pessoais ligados à cultura artística, como filme, artista e música preferidos.</p>",
+    hab7: "<p>Habilidades trabalhadas: H11 e H25 </p>",
+    crit7: "<p>A atividade foi útil porque ajudou a treinar o uso do Simple Present e do Present Continuous de forma prática, além de permitir expressar meus gostos pessoais em inglês.</p>",
 
-       desc8: "<p>Realização de uma redação na plataforma Redação Online</p>",
-      hab8: "<p>Habilidades não informadas</p>",
-      crit8: "<p>Foi importante porque me ajudou a praticar a escrita de forma estruturada, permitindo refletir sobre o tema e melhorar minha organização de ideias.</p>",
+    desc8: "<p>Realização de uma redação na plataforma Redação Online</p>",
+    hab8: "<p>Habilidades não informadas</p>",
+    crit8: "<p>Foi importante porque me ajudou a praticar a escrita de forma estruturada, permitindo refletir sobre o tema e melhorar minha organização de ideias.</p>",
+    
+    desc9: "<p>Criamos um reel literário inspirado em Primeiro de Abril, usando o Batalhão da PM como plano de fundo. O objetivo foi mostrar como esse espaço, palco da Novembrada, se conecta com as prisões da ditadura narradas no livro. O vídeo, postado em nossa Revista Literária, trouxe imagens reais e citações para contextualizar a história do autor com a geografia da cidade.</p>",
+    hab9: "<p>H4 - Reconhecer a pluralidade de manifestações artísticas e culturais como forma deintegração entre pessoas e entre diferentes grupos sociais e étnicos e H16 - Relacionar práticas corporais e artísticas à própria vida, ao convívio social e àformação de identidades.</p>",
+    crit9: "<p>Gostei muito de gravar, conectar o livro com a Novembrada tornou a leitura muito mais real e impactante. O maior desafio foi conseguir transmitir a seriedade desse tema político num formato tão rápido e visual como o Reel.</p>",
 
+    desc10: "<p>Produzi uma Carta de Intenção formal para o ingresso no ensino superior, focando no meu interesse pelo curso de Análise e Desenvolvimento de Sistemas na Unisul. No texto, detalhei meus objetivos acadêmicos e profissionais, justificando minha escolha com base na minha afinidade com a área de tecnologia.</p>",
+    hab10: "<p>Habilidades não informadas</p>",
+    crit10: "<p>Achei a atividade bem útil. Ter que colocar no papel os motivos para cursar Análise e Desenvolvimento de Sistemas me ajudou a organizar melhor meus planos e ter mais clareza sobre o futuro. Além disso, treinar a escrita formal foi um ótimo exercício para o mundo profissional.</p>",
 
-
+    desc11: "<p>Realização de uma redação na plataforma Redação Online</p>",
+    hab11: "<p>Habilidades não informadas</p>",
+    crit11: "<p>Foi importante porque me ajudou a praticar a escrita de forma estruturada, permitindo refletir sobre o tema e melhorar minha organização de ideias.</p>",
   };
 
   conteudo.innerHTML = textos[tipo];
